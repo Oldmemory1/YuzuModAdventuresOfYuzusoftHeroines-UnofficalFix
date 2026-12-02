@@ -165,6 +165,7 @@ can_destroy_planet_with_PLANET_KILLER_BACK_IN_TIME = {
 				OR = {
 					has_ethic = ethic_xenophobe
 					has_ethic = ethic_fanatic_xenophobe
+					has_ethic = ethic_absolute_xenophobe
 				}
 			}
 		}

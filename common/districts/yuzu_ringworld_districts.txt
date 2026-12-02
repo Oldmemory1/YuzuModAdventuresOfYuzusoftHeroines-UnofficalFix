@@ -690,7 +690,9 @@ district_yuzu_sunset_ringworld_dream = {
 
 	planet_modifier = {
 		planet_housing_add = 5000
+        planet_max_districts_add = 1
 	}
+
 
 	triggered_planet_modifier = {
 		potential = {

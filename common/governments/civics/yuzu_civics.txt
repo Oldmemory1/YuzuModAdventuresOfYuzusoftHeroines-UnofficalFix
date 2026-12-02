@@ -39,6 +39,7 @@ civic_yuzu_social_talent = {
 
 		ethics = {
 			NOR = { 
+				value = ethic_absolute_xenophobe
 				value = ethic_fanatic_xenophobe 
 				value = ethic_xenophobe
 			}
@@ -111,8 +112,10 @@ civic_yuzu_apocalypse_hunters = {
 			OR = {
 				value = ethic_xenophile
 				value = ethic_fanatic_xenophile
+				value = ethic_absolute_xenophile
 				value = ethic_pacifist
 				value = ethic_fanatic_pacifist
+				value = ethic_absolute_pacifist
 			}
 		}
 	}

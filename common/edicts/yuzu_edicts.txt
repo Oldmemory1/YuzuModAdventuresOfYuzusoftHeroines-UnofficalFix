@@ -379,6 +379,7 @@ yuzu_wish_peace = {
 		OR = {
 			has_ethic = ethic_pacifist
 			has_ethic = ethic_fanatic_pacifist
+			has_ethic = ethic_absolute_pacifist
 		}
 	}
 

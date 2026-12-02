@@ -37,13 +37,16 @@ yuzu_elite_researcher = {
 	resources = {
 		category = planet_researchers
 		produces = {
-			physics_research = 6
-			society_research = 6
-			engineering_research = 6
-			unity = 5
+			physics_research = 8
+			society_research = 8
+			engineering_research = 8
+			unity = 6
 		}
 		upkeep = {
-			consumer_goods = 12
+			consumer_goods = 13
+			volatile_motes = 1
+			rare_crystals = 1
+			exotic_gases = 1
 		}
 	}
 
@@ -95,7 +98,7 @@ yuzu_elite_researcher_manager_physics = {
 
 	planet_modifier = {
 		planet_jobs_physics_research_produces_mult = 0.03
-		planet_physicists_upkeep_mult = 0.03
+		planet_researchers_upkeep_mult = 0.03
 	}
 
 	weight = {
@@ -144,7 +147,7 @@ yuzu_elite_researcher_manager_society = {
 
 	planet_modifier = {
 		planet_jobs_society_research_produces_mult = 0.03
-		planet_biologists_upkeep_mult = 0.03
+		planet_researchers_upkeep_mult = 0.03
 	}
 
 	weight = {
@@ -197,7 +200,7 @@ yuzu_elite_researcher_manager_engineering = {
 		# produces 倍率生成（generate_mult_modifiers 仅保留 upkeep），
 		# 因此 CWTools 会对此键报 CW262。此处按 CSV 原样保留。
 		planet_jobs_engineering_research_produces_mult = 0.03
-		planet_engineers_upkeep_mult = 0.03
+		planet_researchers_upkeep_mult = 0.03
 	}
 
 	weight = {

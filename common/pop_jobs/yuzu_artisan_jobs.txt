@@ -81,13 +81,13 @@ yuzu_elite_artisan = {
 			food = 54
 		}
 
-		# 催化加工 + 能工巧匠：CSV 第 18 行写的是 54 矿物，照实实现
+		# 催化加工 + 能工巧匠：54 食物
 		upkeep = {
 			trigger = {
 				industrial_jobs_are_catalytic_trigger = yes
 				artisan_is_artificer_trigger = yes
 			}
-			minerals = 54
+			food = 54
 		}
 	}
 
@@ -200,13 +200,13 @@ yuzu_elite_artisan_manager = {
 			food = 270
 		}
 
-		# 催化加工 + 能工巧匠：CSV 第 19 行写的是 270 矿物，照实实现
+		# 催化加工 + 能工巧匠：CSV 第 19 行写的是 270 食物
 		upkeep = {
 			trigger = {
 				industrial_jobs_are_catalytic_trigger = yes
 				artisan_is_artificer_trigger = yes
 			}
-			minerals = 270
+			food = 270
 		}
 	}
 

@@ -1,5 +1,10 @@
 # 柚子环世界殖民地类型（13 个：夕阳 8 + 深渊 5）
 #
+# 岗位按政体类型分发，与 FE 建筑 / 环世界区划的精英岗位约定一致：
+#   非格式塔（is_gestalt = no）：yuzu 精英岗位，每 xx 人口 +1
+#   格式塔（is_gestalt = yes）：对应的原版子个体岗位，每 xx 人口 +1
+# 没有精英对应岗位的类型（统一）在非格式塔分支保留普通岗位（官僚）。
+#
 # 岗位通过原版 `job_<job>_per_pop` 行星修饰符提供：
 #   0.1 = 每 10 人口 +1 岗位，0.2 = 每 5 人口 +1 岗位。
 # 不用 script value 手算人口；`mod_job_*_per_pop` 的 tooltip 由原版 / mod 本地化提供。
@@ -23,7 +28,30 @@ col_yuzu_sunset_ring_foundry = {
 	planet_modifier = {
 		planet_metallurgists_produces_mult = 0.2
 		planet_metallurgists_upkeep_mult = -0.2
-		job_foundry_per_pop = 0.1
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			exists = owner
+			owner = {
+				is_gestalt = no
+			}
+		}
+		modifier = {
+			job_yuzu_elite_foundry_per_pop = 0.1
+		}
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			exists = owner
+			owner = {
+				is_gestalt = yes
+			}
+		}
+		modifier = {
+			job_fabricator_per_pop = 0.1
+		}
 	}
 
 	triggered_planet_modifier = {
@@ -64,7 +92,31 @@ col_yuzu_sunset_ring_factory = {
 	planet_modifier = {
 		planet_artisans_produces_mult = 0.2
 		planet_artisans_upkeep_mult = -0.2
-		job_artisan_per_pop = 0.1
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			exists = owner
+			owner = {
+				is_gestalt = no
+			}
+		}
+		modifier = {
+			job_yuzu_elite_artisan_per_pop = 0.1
+		}
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			exists = owner
+			owner = {
+				is_gestalt = yes
+				is_wilderness_empire = no
+			}
+		}
+		modifier = {
+			job_artisan_drone_per_pop = 0.1
+		}
 	}
 
 	triggered_planet_modifier = {
@@ -103,7 +155,30 @@ col_yuzu_sunset_ring_trade = {
 
 	planet_modifier = {
 		planet_jobs_trade_produces_mult = 0.25
-		job_trader_per_pop = 0.1
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			exists = owner
+			owner = {
+				is_gestalt = no
+			}
+		}
+		modifier = {
+			job_yuzu_elite_trader_per_pop = 0.1
+		}
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			exists = owner
+			owner = {
+				is_gestalt = yes
+			}
+		}
+		modifier = {
+			job_logistics_drone_per_pop = 0.1
+		}
 	}
 
 	weight_modifier = {
@@ -127,9 +202,32 @@ col_yuzu_sunset_ring_research = {
 	planet_modifier = {
 		planet_researchers_produces_mult = 0.2
 		planet_researchers_upkeep_mult = -0.2
-		job_physicist_per_pop = 0.1
-		job_biologist_per_pop = 0.1
-		job_engineer_per_pop = 0.1
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			exists = owner
+			owner = {
+				is_gestalt = no
+			}
+		}
+		modifier = {
+			job_yuzu_elite_researcher_per_pop = 0.1
+		}
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			exists = owner
+			owner = {
+				is_gestalt = yes
+			}
+		}
+		modifier = {
+			job_calculator_physicist_per_pop = 0.1
+			job_calculator_biologist_per_pop = 0.1
+			job_calculator_engineer_per_pop = 0.1
+		}
 	}
 
 	weight_modifier = {
@@ -152,7 +250,30 @@ col_yuzu_sunset_ring_mining = {
 
 	planet_modifier = {
 		planet_miners_produces_mult = 0.5
-		job_miner_per_pop = 0.1
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			exists = owner
+			owner = {
+				is_gestalt = no
+			}
+		}
+		modifier = {
+			job_yuzu_elite_miner_per_pop = 0.1
+		}
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			exists = owner
+			owner = {
+				is_gestalt = yes
+			}
+		}
+		modifier = {
+			job_mining_drone_per_pop = 0.1
+		}
 	}
 
 	weight_modifier = {
@@ -175,7 +296,30 @@ col_yuzu_sunset_ring_farming = {
 
 	planet_modifier = {
 		planet_farmers_produces_mult = 0.5
-		job_farmer_per_pop = 0.1
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			exists = owner
+			owner = {
+				is_gestalt = no
+			}
+		}
+		modifier = {
+			job_yuzu_elite_farmer_per_pop = 0.1
+		}
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			exists = owner
+			owner = {
+				is_gestalt = yes
+			}
+		}
+		modifier = {
+			job_agri_drone_per_pop = 0.1
+		}
 	}
 
 	weight_modifier = {
@@ -198,7 +342,30 @@ col_yuzu_sunset_ring_generator = {
 
 	planet_modifier = {
 		planet_technician_produces_mult = 0.5
-		job_technician_per_pop = 0.1
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			exists = owner
+			owner = {
+				is_gestalt = no
+			}
+		}
+		modifier = {
+			job_yuzu_elite_technician_per_pop = 0.1
+		}
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			exists = owner
+			owner = {
+				is_gestalt = yes
+			}
+		}
+		modifier = {
+			job_technician_drone_per_pop = 0.1
+		}
 	}
 
 	weight_modifier = {
@@ -222,7 +389,31 @@ col_yuzu_sunset_ring_unity = {
 	planet_modifier = {
 		planet_bureaucrats_produces_mult = 0.2
 		planet_bureaucrats_upkeep_mult = -0.2
-		job_bureaucrat_per_pop = 0.1
+	}
+
+	# 统一型没有精英对应岗位：非格式塔保留普通官僚
+	triggered_planet_modifier = {
+		potential = {
+			exists = owner
+			owner = {
+				is_gestalt = no
+			}
+		}
+		modifier = {
+			job_bureaucrat_per_pop = 0.1
+		}
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			exists = owner
+			owner = {
+				is_gestalt = yes
+			}
+		}
+		modifier = {
+			job_coordinator_per_pop = 0.1
+		}
 	}
 
 	weight_modifier = {
@@ -250,7 +441,30 @@ col_yuzu_abyss_ring_foundry = {
 	planet_modifier = {
 		planet_metallurgists_produces_mult = 0.5
 		planet_metallurgists_upkeep_mult = -0.5
-		job_foundry_per_pop = 0.2
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			exists = owner
+			owner = {
+				is_gestalt = no
+			}
+		}
+		modifier = {
+			job_yuzu_elite_foundry_per_pop = 0.2
+		}
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			exists = owner
+			owner = {
+				is_gestalt = yes
+			}
+		}
+		modifier = {
+			job_fabricator_per_pop = 0.2
+		}
 	}
 
 	weight_modifier = {
@@ -275,7 +489,31 @@ col_yuzu_abyss_ring_factory = {
 	planet_modifier = {
 		planet_artisans_produces_mult = 0.5
 		planet_artisans_upkeep_mult = -0.5
-		job_artisan_per_pop = 0.2
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			exists = owner
+			owner = {
+				is_gestalt = no
+			}
+		}
+		modifier = {
+			job_yuzu_elite_artisan_per_pop = 0.2
+		}
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			exists = owner
+			owner = {
+				is_gestalt = yes
+				is_wilderness_empire = no
+			}
+		}
+		modifier = {
+			job_artisan_drone_per_pop = 0.2
+		}
 	}
 
 	weight_modifier = {
@@ -298,7 +536,30 @@ col_yuzu_abyss_ring_trade = {
 
 	planet_modifier = {
 		planet_jobs_trade_produces_mult = 0.5
-		job_trader_per_pop = 0.2
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			exists = owner
+			owner = {
+				is_gestalt = no
+			}
+		}
+		modifier = {
+			job_yuzu_elite_trader_per_pop = 0.2
+		}
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			exists = owner
+			owner = {
+				is_gestalt = yes
+			}
+		}
+		modifier = {
+			job_logistics_drone_per_pop = 0.2
+		}
 	}
 
 	weight_modifier = {
@@ -322,9 +583,32 @@ col_yuzu_abyss_ring_research = {
 	planet_modifier = {
 		planet_researchers_produces_mult = 0.5
 		planet_researchers_upkeep_mult = -0.5
-		job_physicist_per_pop = 0.2
-		job_biologist_per_pop = 0.2
-		job_engineer_per_pop = 0.2
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			exists = owner
+			owner = {
+				is_gestalt = no
+			}
+		}
+		modifier = {
+			job_yuzu_elite_researcher_per_pop = 0.2
+		}
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			exists = owner
+			owner = {
+				is_gestalt = yes
+			}
+		}
+		modifier = {
+			job_calculator_physicist_per_pop = 0.2
+			job_calculator_biologist_per_pop = 0.2
+			job_calculator_engineer_per_pop = 0.2
+		}
 	}
 
 	weight_modifier = {
@@ -348,7 +632,31 @@ col_yuzu_abyss_ring_unity = {
 	planet_modifier = {
 		planet_bureaucrats_produces_mult = 0.5
 		planet_bureaucrats_upkeep_mult = -0.5
-		job_bureaucrat_per_pop = 0.1
+	}
+
+	# 统一型没有精英对应岗位：非格式塔保留普通官僚
+	triggered_planet_modifier = {
+		potential = {
+			exists = owner
+			owner = {
+				is_gestalt = no
+			}
+		}
+		modifier = {
+			job_bureaucrat_per_pop = 0.1
+		}
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			exists = owner
+			owner = {
+				is_gestalt = yes
+			}
+		}
+		modifier = {
+			job_coordinator_per_pop = 0.1
+		}
 	}
 
 	weight_modifier = {

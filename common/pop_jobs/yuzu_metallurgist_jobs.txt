@@ -177,11 +177,12 @@ yuzu_elite_foundry_manager = {
 
 	resources = {
 		category = planet_metallurgists
-		# 非催化：矿物 -> 合金 + 工程学 + 凝聚力
+		# 非催化：矿物 -> 合金 + 工程学 + 凝聚力 + 活体金属
 		produces = {
 			trigger = {
 				industrial_jobs_are_catalytic_trigger = no
 			}
+			sr_living_metal = 1
 			alloys = 60
 			engineering_research = 20
 			unity = 5
@@ -190,10 +191,10 @@ yuzu_elite_foundry_manager = {
 			trigger = {
 				industrial_jobs_are_catalytic_trigger = no
 			}
-			sr_living_metal = 1
+			
 			minerals = 200
 		}
-		# 催化加工：食物 -> 合金 + 工程学 + 凝聚力
+		# 催化加工：食物 -> 合金 + 工程学 + 凝聚力 + 活体金属
 		produces = {
 			trigger = {
 				industrial_jobs_are_catalytic_trigger = yes
@@ -201,12 +202,12 @@ yuzu_elite_foundry_manager = {
 			alloys = 75
 			engineering_research = 25
 			unity = 5
+			sr_living_metal = 1
 		}
 		upkeep = {
 			trigger = {
 				industrial_jobs_are_catalytic_trigger = yes
 			}
-			sr_living_metal = 1
 			food = 300
 		}
 	}
